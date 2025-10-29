@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cálculo TMB - Mifflin-St Jeor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .titulo-fondo {
+            background-color: #0d6efd; /* Azul Bootstrap */
+            color: white;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-light py-5">
+<div class="container">
+    <div class="card shadow p-4">
+
+        <!-- Título con fondo -->
+        <div class="titulo-fondo mb-4">
+            <h2 class="mb-0">Calculadora de TMB (Mifflin-St Jeor)</h2>
+        </div>
+
+        <form method="POST" class="row g-3">
+
+            <div class="col-md-4">
+                <label for="peso" class="form-label">Peso (kg)</label>
+                <input type="number" step="0.1" name="peso" id="peso" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <label for="altura" class="form-label">Altura (cm)</label>
+                <input type="number" step="0.1" name="altura" id="altura" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <label for="edad" class="form-label">Edad (años)</label>
+                <input type="number" name="edad" id="edad" class="form-control" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Género</label><br>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="genero" id="hombre" value="hombre" required>
+                    <label class="form-check-label" for="hombre">Hombre</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="genero" id="mujer" value="mujer">
+                    <label class="form-check-label" for="mujer">Mujer</label>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <label for="actividad" class="form-label">Nivel de Actividad</label>
+                <select name="actividad" id="actividad" class="form-select" required>
+                    <option value="sedentario">Sedentario (poco o ningún ejercicio)</option>
+                    <option value="ligera">Actividad Ligera (1-3 días/semana)</option>
+                    <option value="moderada">Actividad Moderada (3-5 días/semana)</option>
+                    <option value="alta">Actividad Alta (6-7 días/semana)</option>
+                </select>
+            </div>
+
+            <div class="col-12 text-center">
+                <button type="submit" class="btn btn-primary mt-3">Calcular</button>
+            </div>
+        </form>
+
+        <hr>
+        <div class="mt-4 text-center">
+            <h4>Resultados:</h4>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
+
